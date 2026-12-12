@@ -1,6 +1,6 @@
 {
   "name": "linkflow-plugin",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Visual Link Manager for Obsidian",
   "main": "main.js",
   "scripts": {

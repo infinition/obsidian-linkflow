@@ -1,8 +1,8 @@
 {
     "id": "linkflow",
     "name": "LinkFlow",
-    "version": "1.0.3",
-    "minAppVersion": "1.5.0",
+    "version": "1.0.4",
+    "minAppVersion": "1.8.0",
     "description": "Turn your links into visual Pinterest-style cards with automatic metadata fetching.",
     "author": "Fabien Polly (Infinition)",
     "authorUrl": "https://github.com/infinition",
