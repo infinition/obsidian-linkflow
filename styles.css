@@ -598,3 +598,7 @@
 .linkflow-modal-title {
     margin-bottom: 0;
 }
+
+.favicon.is-hidden {
+    display: none;
+}

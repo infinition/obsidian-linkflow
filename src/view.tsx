@@ -272,7 +272,7 @@ const LinkDashboard = ({ plugin }: { plugin: LinkFlowPlugin }) => {
                             </div>
                             <div className="card-content">
                                 <div className="card-meta">
-                                    {link.favicon && <img src={link.favicon} className="favicon" alt="" onError={(e) => (e.currentTarget.style.display = 'none')} />}
+                                    {link.favicon && <img src={link.favicon} className="favicon" alt="" onError={(e) => e.currentTarget.classList.add('is-hidden')} />}
                                     <span className="site-name">{link.siteName || getHostname(link.url)}</span>
                                 </div>
                                 <h3 onClick={() => handleOpenLink(link.url)} style={{ cursor: 'pointer' }}>{link.title || link.url}</h3>

@@ -348,7 +348,7 @@ class LinkFlowSettingTab extends PluginSettingTab {
     display(): void {
         const { containerEl } = this;
         containerEl.empty();
-        containerEl.createEl('h2', { text: t("settings_title") });
+        new Setting(containerEl).setName(t("settings_title")).setHeading();
         new Setting(containerEl)
             .setName(t("target_file_name"))
             .setDesc(t("target_file_desc"))
